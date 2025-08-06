@@ -1,0 +1,24 @@
+-- Tabela główna - Instrukcje
+CREATE TABLE instructions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    instruction_name TEXT NOT NULL,
+    author TEXT,
+    edition_number TEXT,
+    date_added TEXT,
+    requirements TEXT,
+    procedure_description TEXT,
+    descriptive_characteristic TEXT,
+    compliance_status TEXT
+);
+
+-- Tabela - Charakterystyki Metrologiczne
+CREATE TABLE metrology_characteristics (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    instruction_id INTEGER NOT NULL,  -- klucz obcy do instrukcji
+    name TEXT NOT NULL,
+    standard_value TEXT,
+    tol_minus TEXT,
+    tol_plus TEXT,
+    unit TEXT,
+    FOREIGN KEY (instruction_id) REFERENCES instructions(id) ON DELETE CASCADE
+);

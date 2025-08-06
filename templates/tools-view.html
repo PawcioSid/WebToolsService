@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.122.0">
+    <title>WEB Tools</title>
+
+    <link rel="icon" href="{{ url_for('static', filename='svg/icons.svg') }}" type="image/svg+xml">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/bootstrap.min.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/StronaV1.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sidebars.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/headers.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/summernote.min.css') }}">
+
+    <script src="{{ url_for('static', filename='js/bootstrap.bundle.min.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/sidebars.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/tools-view.js') }}" defer></script>
+    <script src="{{ url_for('static', filename='js/summernote.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/jquery-3.6.4.min.js') }}"></script>
+  </head>
+
+  <body>
+
+    <header class="p-2 text-bg-dark">
+      <div class="container">
+        <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
+          <a href="#" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+            <svg class="bi me-2" width="32" height="32" role="img" aria-label="Bootstrap"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-tools"/></svg>
+          </a>
+          <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 mb-md-0">
+            <li><a href="#" class="nav-link px-2 text-secondary">Start</a></li>
+            <li><a href="#" class="nav-link px-2 text-white">Statystyki</a></li>
+            <li><a href="#" class="nav-link px-2 text-white">Pomoc</a></li>
+            <li><a href="#" class="nav-link px-2 text-white">Kontakt</a></li>
+            <li><a href="#" class="nav-link px-2 text-white">O nas</a></li>
+          </ul>
+          <form class="col-12 col-lg-auto mb-3 mb-lg-0 me-lg-3" role="search">
+            <input type="search" class="form-control form-control-dark text-bg-dark" placeholder="Search..." aria-label="Search">
+          </form>
+          <div class="text-end">
+            <button type="button" class="btn btn-outline-light me-2">Logowanie</button>
+            <button type="button" class="btn btn-warning">Rejestracja</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="d-flex align-items-stretch flex-nowrap" style="min-height: 160vh;">
+      <div class="d-flex flex-grow-1">
+        <div class="flex-shrink-0 p-3" style="width: 280px; min-height: 100vh;">
+          <a href="/" class="d-flex align-items-center pb-3 mb-3 link-body-emphasis text-decoration-none border-bottom">
+            <span class="fs-5 fw-semibold">Panel użytkownika</span>
+          </a>
+          <ul class="list-unstyled ps-0">
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                  data-bs-toggle="collapse" data-bs-target="#tools-collapse" aria-expanded="true">
+                Karty narzędzi
+              </button>
+              <div class="collapse show" id="tools-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="http://127.0.0.1:5000/tools-view/" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-tools"/></svg><span>Wyświetl </span></a></li>
+                  <li><a href="http://127.0.0.1:5000/tool-add/" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-wrench-adjustable"/></svg>Utwórz </a></li>
+                  <li><a href="#" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-archive-fill"/></svg>Archiwum</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                  data-bs-toggle="collapse" data-bs-target="#documetation-collapse" aria-expanded="false">
+                Dokumentacja
+              </button>
+              <div class="collapse" id="documetation-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="#" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-folder-fill"/></svg>Wyświetl </a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                  data-bs-toggle="collapse" data-bs-target="#instruction-collapse" aria-expanded="false">
+                Instrukcje
+              </button>
+              <div class="collapse" id="instruction-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="http://127.0.0.1:5000/instruction-view/" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-folder-fill"/></svg>Wyświetl </a></li>
+                  <li><a href="http://127.0.0.1:5000/instruction-add/" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-file-earmark-plus-fill"/></svg>Utwórz </a></li>
+                  <li><a href="#" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-archive-fill"/></svg>Archiwum</a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                  data-bs-toggle="collapse" data-bs-target="#location-collapse" aria-expanded="false">
+                Lokalizacje
+              </button>
+              <div class="collapse" id="location-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="http://127.0.0.1:5000/location-view/"  class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-house-fill"/></svg>Wyświetl </a></li>
+                  <li><a href="http://127.0.0.1:5000/location-add/"  class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-house-add-fill"/></svg>Utwórz </a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                  data-bs-toggle="collapse" data-bs-target="#workers-collapse" aria-expanded="false">
+                Pracownicy
+              </button>
+              <div class="collapse" id="workers-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="http://127.0.0.1:5000/workers-view/" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-people-fill"/></svg>Wyświetl </a></li>
+                  <li><a href="http://127.0.0.1:5000/workers-add/" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-person-fill-add"/></svg>Utwórz </a></li>
+                </ul>
+              </div>
+            </li>
+            <li class="border-top my-3"></li>
+            <li class="mb-1">
+              <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                  data-bs-toggle="collapse" data-bs-target="#account-collapse" aria-expanded="false">
+                Konto użytkownika
+              </button>
+              <div class="collapse" id="account-collapse">
+                <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                  <li><a href="http://127.0.0.1:5000/users-add/" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-person-fill-add"/></svg>Utwórz użytkownika</a></li>
+                  <li><a href="http://127.0.0.1:5000/users-view/" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-people-fill"/></svg>Profil użytkownika</a></li>
+                  <li><a href="#" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-wrench-adjustable-circle-fill"/></svg>Ustawienia</a></li>
+                  <li><a href="#" class="link-body-emphasis d-inline-flex text-decoration-none rounded"><svg class="bi pe-none me-2" width="16" height="16"><use xlink:href="{{ url_for('static', filename='svg/icons.svg') }}#bi bi-door-open-fill"/></svg>Wyloguj</a></li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="b-example-divider b-example-vr"></div>
+        <div class="d-flex container flex-grow-1" style="min-height: 100vh;" id="content">
+          <ul class="tools-List" id="toolsList"></ul>
+        </div>
+      </div>
+    </main>
+
+    <div class="text-bg-dark text-white align-items-left">
+      <footer class="p-2 ">
+        <div>
+          <a href="#" class="nav-link text-white">2025 BigTools, Inc</a>
+        </div>
+      </footer>
+    </div>
+
+  </body>
+</html>
+

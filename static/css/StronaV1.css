@@ -1,0 +1,397 @@
+    html, body {
+       height: 100%;
+       width: 100%;
+       margin: 0;
+   }
+
+   main {
+       display: flex;
+       flex-direction: column;
+       min-height: 100vh;
+       background-image: url("../images/tools.png");
+
+   }
+
+   .container {
+       flex-grow: 1;
+       display: flex;
+       flex-direction: column;
+       justify-content: space-between;
+       max-width: 1920px;
+       width: 100%;
+   }
+
+   footer {
+       margin-top: auto;
+   }
+
+  .d-flex {
+      align-items: stretch;
+  }
+
+  }
+  .bd-placeholder-img {
+    font-size: 1.125rem;
+    text-anchor: middle;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+  }
+
+  @media (min-width: 1200px) {
+    .bd-placeholder-img-lg {
+      font-size: 3.5rem;
+    }
+  }
+
+  .b-example-divider {
+    width: 100%;
+    min-height: 1.5rem; /* Umożliwia dynamiczne rozszerzanie */
+
+  }
+
+  .b-example-vr {
+    flex-shrink: 0;
+    width: 0.05rem;
+    min-height: 100vh; /* Pozwala na rozszerzanie */
+  }
+
+  .bi {
+    vertical-align: -.125em;
+    fill: currentColor;
+  }
+
+  .nav-scroller {
+    position: relative;
+    z-index: 2;
+    overflow-y: auto; /* Pozwala na przewijanie w pionie */
+  }
+
+  .nav-scroller .nav {
+    display: flex;
+    flex-wrap: nowrap;
+    padding-bottom: 1rem;
+    margin-top: -1px;
+    overflow-x: auto;
+    text-align: center;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .btn-bd-primary {
+    --bd-violet-bg: #712cf9;
+    --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+
+    --bs-btn-font-weight: 600;
+    --bs-btn-color: var(--bs-white);
+    --bs-btn-bg: var(--bd-violet-bg);
+    --bs-btn-border-color: var(--bd-violet-bg);
+    --bs-btn-hover-color: var(--bs-white);
+    --bs-btn-hover-bg: #6528e0;
+    --bs-btn-hover-border-color: #6528e0;
+    --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+    --bs-btn-active-color: var(--bs-btn-hover-color);
+    --bs-btn-active-bg: #5a23c8;
+    --bs-btn-active-border-color: #5a23c8;
+  }
+
+  .bd-mode-toggle {
+    z-index: 1500;
+  }
+
+  .bd-mode-toggle .dropdown-menu .active .bi {
+    display: block !important;
+  }
+  #content {
+
+    /* Ścieżka względna */
+
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    margin: 20px;
+    color: white;
+
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+#workerList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    border-top:1px solid rgba(255, 255, 255, 0.2);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-left:1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin: 5px;
+    color: white;
+}
+
+#workerList li :last-child {
+    border-bottom: none;
+}
+#userList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    border-top:1px solid rgba(255, 255, 255, 0.2);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-left:1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin: 5px;
+    color: white;
+}
+
+#userList li :last-child {
+    border-bottom: none;
+}
+#locationList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    border-top:1px solid rgba(255, 255, 255, 0.2);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-left:1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin: 5px;
+    color: white;
+}
+
+#locationList li :last-child {
+    border-bottom: none;
+}
+
+#instructionList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    border-top:1px solid rgba(255, 255, 255, 0.2);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-left:1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin: 5px;
+    color: white;
+}
+
+#instructionList li :last-child {
+    border-bottom: none;
+}
+#toolsList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    border-top:1px solid rgba(255, 255, 255, 0.2);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    border-left:1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    margin: 5px;
+    color: white;
+}
+
+#toolsList li :last-child {
+    border-bottom: none;
+}
+
+
+button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #fdd700;
+    color: black;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+a {
+    display: block;
+
+    text-align: center;
+    color: #28a745;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Style dla overlay'a okna dialogowego kalibracji */
+.calibration-dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Upewnij się, że jest na wierzchu */
+}
+
+/* Style dla zawartości okna dialogowego kalibracji */
+.calibration-dialog-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 1920px;
+    width: 90%;
+    max-height: 80vh; /* Ogranicz wysokość */
+    overflow-y: auto; /* Dodaj scrollowanie, jeśli zawartość jest za długa */
+    position: relative; /* Dla pozycjonowania przycisku zamknięcia, jeśli będzie */
+}
+
+.calibration-dialog-content h3 {
+    margin-top: 0;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.calibration-dialog-content p {
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.calibration-dialog-content h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.calibration-dialog-content .form-group {
+    margin-bottom: 15px;
+}
+
+.calibration-dialog-content label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #666;
+}
+
+.calibration-dialog-content input[type="number"],
+.calibration-dialog-content select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ważne dla paddingu i szerokości */
+    font-size: 1rem;
+}
+
+.calibration-dialog-content input[type="number"].is-invalid,
+.calibration-dialog-content select.is-invalid {
+    border-color: #dc3545; /* Czerwona ramka dla niepoprawnych pól */
+}
+
+.calibration-dialog-content .invalid-feedback {
+    color: #dc3545;
+    font-size: 0.875em;
+    margin-top: 5px;
+}
+
+.calibration-dialog-content .dialog-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px; /* Odstęp między przyciskami */
+    margin-top: 30px;
+    color: black;
+
+}
+
+.calibration-dialog-content .btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.calibration-dialog-content .btn-primary {
+    background-color: #fdd700; /* Kolor żółty */
+    color: white;
+}
+
+.calibration-dialog-content .btn-primary:hover {
+    background-color: #e6c500; /* Ciemniejszy żółty po najechaniu */
+}
+
+.calibration-dialog-content .btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.calibration-dialog-content .btn-secondary:hover {
+    background-color: #5a6268;
+}
+/* Style dla overlay */
+.custom-dialog-overlay {
+    position: fixed; /* Zmiana na fixed */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Ciemniejsze tło */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Upewnij się, że jest na wierzchu */
+}
+
+/* Dostosowanie dla okna dialogowego, aby było na środku */
+.calibration-dialog-content {
+    /* Twoje istniejące style */
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 1920px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    /* Nowe właściwości do centrowania */
+    position: fixed; /* Zmiana na fixed */
+    top: 50%; /* Przesuń górną krawędź na środek pionowy */
+    left: 50%; /* Przesuń lewą krawędź na środek poziomy */
+    transform: translate(-50%, -50%); /* Przesuń element o połowę swojej szerokości i wysokości w górę i w lewo */
+    z-index: 1001; /* Wyżej niż overlay */
+}
+
+/* Możesz dodać style dla textarea, ponieważ są one używane w nowych promptach */
+.calibration-dialog-content textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    resize: vertical; /* Pozwala na pionowe skalowanie */
+}
